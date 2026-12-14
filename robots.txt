@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://1994coffee.id/sitemap.xml
